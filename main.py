@@ -6,6 +6,7 @@ PNG, at most 1024 per side and 1 MiB) and copies it byte
 for byte into the output directory. The leftovers hold
 their meeting; the milk stands guard; the cake denies
 everything. Deterministic, standard library, no network.
+Revised after gate check: chunk CRCs and scanlines verified.
 """
 
 import os
